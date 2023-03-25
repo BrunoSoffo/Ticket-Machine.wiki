@@ -1,0 +1,1 @@
+## Página dedicada às imagens
